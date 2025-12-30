@@ -1,0 +1,136 @@
+<!-- FILE 1: index.html (First Page) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello Baby 💕</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ffe0ef, #fff5fa);
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .message {
+      max-width: 600px;
+      background: rgba(255,255,255,0.9);
+      padding: 3rem;
+      border-radius: 30px;
+      box-shadow: 0 20px 40px rgba(255,105,180,0.25);
+      text-align: center;
+      animation: fadeIn 2s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    h2 {
+      color: #ff4d88;
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    p {
+      color: #555;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .back-btn {
+      margin-top: 2rem;
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      background: linear-gradient(135deg, #ff5fa2, #ff85c2);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: 600;
+      box-shadow: 0 10px 20px rgba(255,95,162,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .back-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .heartbeat {
+      display: inline-block;
+      animation: heartbeat 1.2s infinite;
+      color: #b30059;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.15); }
+      40% { transform: scale(1); }
+      60% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background: #ff6fae;
+      transform: rotate(45deg);
+      animation: float 8s infinite ease-in-out;
+      opacity: 0.6;
+      z-index: 1;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      width: 18px;
+      height: 18px;
+      background: #ff6fae;
+      border-radius: 50%;
+      position: absolute;
+    }
+
+    .heart::before { top: -9px; left: 0; }
+    .heart::after { left: -9px; top: 0; }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(45deg); }
+      50% { transform: translateY(-30px) rotate(45deg); }
+      100% { transform: translateY(0) rotate(45deg); }
+    }
+
+    .one { top: 10%; left: 15%; }
+    .two { top: 70%; left: 80%; }
+    .three { top: 80%; left: 25%; }
+    .four { top: 20%; left: 75%; }
+  </style>
+</head>
+<body>
+  <div class="heart one"></div>
+  <div class="heart two"></div>
+  <div class="heart three"></div>
+  <div class="heart four"></div>
+
+  <div class="message">
+    <h2>💖 My Love 💖</h2>
+    <p>
+      HAPPY NEW YEAR RAYYAN, MY LOVE, MY POOKIE, MY DARLING, MY JAAN, MY HUBBY 😘😘😘😘💗💗💗💗💗<br><br>
+      First of all I am so thankful that God made us reunite in 2025 and we finally cleared things and had a fresh start. And that fresh start was so good like so freaking good that till date our relationship is going so good and nazar na lage but I am so thankful for our relationship.<br><br>
+      You know a few days back I came upon a post where they were telling this particular is their purple and to think of it surely <span class="heartbeat"><strong>YOU ARE MY PURPLE 💜</strong></span> — a person who enters into your life and life turns all happy and joy. You are my PURPLE 💜💜💜💜💜<br><br>
+      Not just purple darling, you are the whole rainbow 🌈 which makes me as happy as a cute girl child. I am always so full of energy, happy and feel safe around you.<br><br>
+      Thank you so much darling, thank you so much 💗💗💗💗😘😘<br><br>
+      <strong>I LOVE YOU SO MUCH WITH ALL I HAVE IN ME 💞</strong>
+    </p>
+    <a href="index.html" class="back-btn">← Back to Hello Baby 💕</a>
+  </div>
+</body>
+</html>
